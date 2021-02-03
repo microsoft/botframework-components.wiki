@@ -1,7 +1,12 @@
-# Package properties
+If your component consists solely of declarative assets (no code) you can publish to both NuGet and NPM feeds. Follow the instructions for
+1. [.nuspec](#nuspec)
+1. [package.json](#packagejson)
+
+
+# Packaging for NuGet
 
 ## .nuspec
-Components that are solely declarative assets do not have any code associated with them, so you have to generate a `.nuspec` file to package it for NuGet. Create a NuSpec file with the following properties.
+A `.nuspec. file is an XML manifest that contains package metadata. This is used both to buil the package and to provide information to consumers. The manifest is always included in a package. Create a NuSpec file with the following properties.
 ```
 <?xml version="1.0"?>
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
@@ -36,4 +41,21 @@ If the component has a .csproj file, add the following property group.
     <Copyright>© Microsoft Corporation. All rights reserved.</Copyright>
   </PropertyGroup>
 ```
+
+# Packaging for NPM
+_Add steps for generating package.json and preparing._
 ## package.json
+```
+{
+  "name": "<--namespace and component-->",
+  "version": "<-- version -->",
+  "keywords": [ "bf-component" ],
+  "description": "<-- Add description -->",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Bot Framework",
+  "license": "MIT"
+}
+```
