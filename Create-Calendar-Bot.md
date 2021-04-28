@@ -1,8 +1,3 @@
-This folder contains a Bot Project created with Bot Framework Composer.
-
-The full documentation for Composer lives here:
-https://github.com/microsoft/botframework-composer
-
 To test this bot locally, you will need to complete the following steps:
 1. Provision your Azure resources for local development
 2. Configure your authentication settings
