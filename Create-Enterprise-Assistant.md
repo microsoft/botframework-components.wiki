@@ -63,7 +63,7 @@ You must configure an authentication connection on your Azure Bot Registration i
     ```
 
 
-4. Add your OAuth setting to your Azure Bot Service:
+4. Add your OAuth setting to your Azure Bot Service. The values for `bot-name`, `bot-rg`, `bot-app-id`, and `bot-app-secret` can be found in your bot's publish profile.
     ```
     az bot authsetting create  --name <bot-name> --resource-group <bot-rg> --client-id <bot-app-id> --client-secret <bot-app-secret>  --service "Aadv2" --setting-name "Outlook" --provider-scope-string "Contacts.Read Directory.Read.All People.Read People.Read.All User.ReadBasic.All User.Read.All" --parameters clientId="<bot-app-id>" clientSecret="<bot-app-secret>" tenantId=common
     ```
