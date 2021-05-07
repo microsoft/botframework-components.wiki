@@ -163,7 +163,7 @@ After provisioning your Azure resources and configuring your authentication conn
 
 ### 5. Publish to Azure
 To publish your bots, follow these steps:
-- If you have not already provisioned your bots, follow the Composer instructions [here]() to create a publish profile
+- If you have not already provisioned your bots, follow the Composer instructions [here]() to create your Azure resources and publishing profiles
 - update your skillHostEndpoint to your production bot endpoint
 - Update your skill app ids to your production skill endpoints
 - Publish your bots via the Publish tab
