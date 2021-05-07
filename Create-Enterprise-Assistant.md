@@ -138,8 +138,12 @@ You must configure an authentication connection on your Azure Bot Registration i
     ```
 
 ### 4. Configure allowed callers
+For each of your bots, follow these steps to register allowed callers:
+1. Open **Configure > Skill configuration**
+2. Add the App ID(s) that should be allowed to call your bot. For your root bot, this should be the IDs of the skills. For the skill bots, this should be the ID of the root bots.
 
 ### 5. (Optional) Create skill manifests
+If you wish to make your skills available to other projects (or developers) you can include a skill manifest. This allows your skill to describe its capabilities and connection information and be added to other projects. Follow the instructions [here]() to create a skill manifest.
 
 ### 6. Publish to Azure
 To publish your bots, follow these steps:
