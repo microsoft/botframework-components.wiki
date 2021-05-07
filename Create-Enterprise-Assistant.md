@@ -5,6 +5,7 @@ To test this bot locally, you will need to complete the following steps:
 2. Configure authentication settings for your People skill
 3. Configure authentication settings for your Calendar skill
 4. Configure skill connections with allowedCallers and skill manifests
+5. Publish to Azure
 
 ### 1. Provision Azure Resources
 In order to test this bot locally, you will need the following services provisioned in Azure:
@@ -159,3 +160,10 @@ After provisioning your Azure resources and configuring your authentication conn
             "allowedCallers": [ "<root app id>" ]
           },
         ```
+
+### 5. Publish to Azure
+To publish your bots, follow these steps:
+     - If you have not already provisioned your bots, follow the Composer instructions [here]() to create a publish profile
+     - update your skillHostEndpoint to your production bot endpoint
+     - Update your skill app ids to your production skill endpoints
+     - Publish your bots via the Publish tab
