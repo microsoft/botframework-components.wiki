@@ -4,8 +4,9 @@ To test this bot locally, you will need to complete the following steps:
 1. Provision Azure resources for local development of your root bot and each skill
 2. Configure authentication settings for your People skill
 3. Configure authentication settings for your Calendar skill
-4. Configure skill connections with allowedCallers and skill manifests
-5. Publish to Azure
+4. Configure allowed callers
+5. (Optional) Create skill manifests
+6. Publish to Azure
 
 ### 1. Provision Azure Resources
 In order to test this bot locally, you will need the following services provisioned in Azure:
@@ -136,32 +137,11 @@ You must configure an authentication connection on your Azure Bot Registration i
     }
     ```
 
-### 4. Configure Skill connections
-After provisioning your Azure resources and configuring your authentication connections, update the following settings in your Composer bot settings:
-- In your root bot, set the following properties:
-    - Microsoft App Id
-    - Microsoft App Password
-    - LUIS authoring key
-    - LUIS endpoint key 
-    - LUIS region
-    - QnA Maker subscription key
-    - In **Advanced Settings View (json)**, set the app IDs of the skills that will be allowed to communicate with your root bot. 
-        ```
-            "skills": {
-              "allowedCallers": [ "<skill app id>" ]
-            },
-        ```
-- In your skill bots, set the following properties:
-    - Microsoft App Id
-    - Microsoft App Password
-    - In **Advanced Settings View (json)**, set the app IDs of the bots that will be allowed to communicate with your skill bot. 
-        ```
-           "skills": {
-            "allowedCallers": [ "<root app id>" ]
-          },
-        ```
+### 4. Configure allowed callers
 
-### 5. Publish to Azure
+### 5. (Optional) Create skill manifests
+
+### 6. Publish to Azure
 To publish your bots, follow these steps:
 - If you have not already provisioned your bots, follow the Composer instructions [here]() to create your Azure resources and publishing profiles
 - update your skillHostEndpoint to your production bot endpoint
