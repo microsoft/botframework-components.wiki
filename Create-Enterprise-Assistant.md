@@ -5,8 +5,6 @@ To test this bot locally, you will need to complete the following steps:
 2. Configure authentication settings for your People skill
 3. Configure authentication settings for your Calendar skill
 4. Configure allowed callers
-5. (Optional) Create skill manifests
-6. Publish to Azure
 
 ### 1. Provision Azure Resources
 In order to test this bot locally, you will need the following services provisioned in Azure:
@@ -141,13 +139,22 @@ You must configure an authentication connection on your Azure Bot Registration i
 For each of your bots, follow these steps to register allowed callers:
 1. Open **Configure > Skill configuration**
 2. Add the App ID(s) that should be allowed to call your bot. For your root bot, this should be the IDs of the skills. For the skill bots, this should be the ID of the root bots.
+3. You should now be able to run and test your bots locally.
 
-### 5. (Optional) Create skill manifests
-If you wish to make your skills available to other projects (or developers) you can include a skill manifest. This allows your skill to describe its capabilities and connection information and be added to other projects. Follow the instructions [here]() to create a skill manifest.
+## Next Steps
+After you have completed the preceding steps to run and test locally, you can follow these steps to publish your projects to Azure:
 
-### 6. Publish to Azure
-To publish your bots, follow these steps:
+### 1. Create skill manifests & publish skills
+Once your resources are provisioned and your authentication settings have been configured, follow these steps to create a skill manifest and publish each of your skills:
+1. In the **Create** tab, click the **More Options** button beside your skill project.
+2. Select **Export as skill** to launch the manifest creation flow
+3. Fill in the properties, dialogs, and triggers you would like to include. Learn more about skill manifest contents [here]().
+4. Fill in the allowed callers field with the ID of your root bot
+5. Select the publishing profile to use for your skill endpoints
+6. Finally, click **Generate and Publish** to publish your skill to your endpoint with the generated manifest. 
+
+### 2. Publish Enterprise Assistant Bot to Azure
+To publish your Enterprise Assistant Bot, follow these steps:
 - If you have not already provisioned your bots, follow the Composer instructions [here]() to create your Azure resources and publishing profiles
-- update your skillHostEndpoint to your production bot endpoint
-- Update your skill app ids to your production skill endpoints
-- Publish your bots via the Publish tab
+- In **Configure > Skill configuration > Call skills**, update your **Skill host endpoint URL** to your production bot skills endpoint (i.e. "http://your-bot-name.azurewebsites.net/api/skills")
+- Publish your bots via the **Publish** tab
