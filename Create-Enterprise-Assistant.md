@@ -156,5 +156,5 @@ Once your resources are provisioned and your authentication settings have been c
 ### 2. Publish Enterprise Assistant Bot to Azure
 To publish your Enterprise Assistant Bot, follow these steps:
 - If you have not already provisioned your bots, follow the Composer instructions [here]() to create your Azure resources and publishing profiles
-- In **Configure > Skill configuration > Call skills**, update your **Skill host endpoint URL** to your production bot skills endpoint (i.e. "http://<bot-name>.azurewebsites.net/api/skills")
+- In **Configure > Skill configuration > Call skills**, update your **Skill host endpoint URL** to your production bot skills endpoint (i.e. "http://\<bot-name\>.azurewebsites.net/api/skills")
 - Publish your bots via the **Publish** tab
