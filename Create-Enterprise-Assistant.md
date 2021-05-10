@@ -139,7 +139,21 @@ You must configure an authentication connection on your Azure Bot Registration i
 For each of your bots, follow these steps to register allowed callers:
 1. Open **Configure > Skill configuration**
 2. Add the App ID(s) that should be allowed to call your bot. For your root bot, this should be the IDs of the skills. For the skill bots, this should be the ID of the root bots.
-3. You should now be able to run and test your bots locally.
+
+### 5. Run and test your bot locally
+1. Running your bot in Composer will automatically create add the following configuration in your root bot's settings, visibile in the **Advanced Settings View**, enabling to your communicate with your local skills:
+```
+"skill": {
+    "Calendar": {
+      "endpointUrl": "<local skill messaging endpoint>",
+      "msAppId": "<skill MS App ID>"
+    },
+    "People": {
+      "endpointUrl": "<local skill messaging endpoint>",
+      "msAppId": "<skill MS App ID>"
+    }
+  }
+```
 
 ## Next Steps
 After you have completed the preceding steps to run and test locally, you can follow these steps to publish your projects to Azure:
@@ -155,6 +169,19 @@ Once your resources are provisioned and your authentication settings have been c
 
 ### 2. Publish Enterprise Assistant Bot to Azure
 To publish your Enterprise Assistant Bot, follow these steps:
-- If you have not already provisioned your bots, follow the Composer instructions [here]() to create your Azure resources and publishing profiles
-- In **Configure > Skill configuration > Call skills**, update your **Skill host endpoint URL** to your production bot skills endpoint (i.e. "http://\<bot-name\>.azurewebsites.net/api/skills")
+1. If you have not already provisioned your bots, follow the Composer instructions [here]() to create your Azure resources and publishing profiles
+2. In **Configure > Skill configuration > Call skills**, update your **Skill host endpoint URL** to your production bot skills endpoint (i.e. "http://\<bot-name\>.azurewebsites.net/api/skills")
+3. Update your skill endpoints to your published endpoint in **Configure > Advanced Settings View**:
+```
+"skill": {
+    "Calendar": {
+      "endpointUrl": "<published skill messaging endpoint>",
+      "msAppId": "<skill MS App ID>"
+    },
+    "People": {
+      "endpointUrl": "<published skill messaging endpoint>",
+      "msAppId": "<skill MS App ID>"
+    }
+  }
+```   
 - Publish your bots via the **Publish** tab
