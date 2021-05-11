@@ -34,7 +34,6 @@ You must configure an authentication connection on your Azure Bot Registration i
     * People.Read.All 
     * User.ReadBasic.All 
     * User.Read.All
-
 9. In the Authentication tab, click **Add a platform**
     1. Select **Web**
     2. Set the URL to https://token.botframework.com/.auth/web/redirect.
@@ -62,7 +61,6 @@ You must configure an authentication connection on your Azure Bot Registration i
     az rest --method patch --url https://graph.microsoft.com/v1.0/applications/<objectId> --body "{ 'requiredResourceAccess': [{'resourceAppId': '00000003-0000-0000-c000-000000000000','resourceAccess': [{ 'id': 'b89f9189-71a5-4e70-b041-9887f0bc7e4a', 'type': 'Scope' }, { 'id': 'b340eb25-3456-403f-be2f-af7a0d370277',	'type': 'Scope'	}, { 'id': 'a154be20-db9c-4678-8ab7-66f6cc099a59',	'type': 'Scope'	}, { 'id': '06da0dbc-49e2-44d2-8312-53f166ab848a', 'type': 'Scope' }, { 'id': 'ff74d97f-43af-4b68-9f2a-b77ee6968c5d', 'type': 'Scope'	}, { 'id': 'ba47897c-39ec-4d83-8086-ee8256fa737d', 'type': 'Scope' } ]}	]}"
     ```
 
-
 4. Add your OAuth setting to your Azure Bot Service. The values for `bot-name`, `bot-rg`, `bot-app-id`, and `bot-app-secret` can be found in your bot's publish profile.
     ```
     az bot authsetting create  --name <bot-name> --resource-group <bot-rg> --client-id <bot-app-id> --client-secret <bot-app-secret>  --service "Aadv2" --setting-name "Outlook" --provider-scope-string "Contacts.Read Directory.Read.All People.Read People.Read.All User.ReadBasic.All User.Read.All" --parameters clientId="<bot-app-id>" clientSecret="<bot-app-secret>" tenantId=common
@@ -86,7 +84,7 @@ You must configure an authentication connection on your Azure Bot Registration i
     * **Client id**: your Microsoft App ID
     * **Client secret**: your Microsoft App Password
     * **Tenant ID**: your Azure Active Directory tenant ID, or "common" to support any tenant
-    * **Scopes**: Calendars.ReadWrite Contacts.Read People.Read User.ReadBasic.All
+    * **Scopes**: Calendars.ReadWrite Contacts.Read People.Read User.ReadBasic.All User.Read
 6. In the **Configuration** tab, click **Manage** next to your Microsoft App ID
 7. In the API permissions tab, click **Add a permission**
 8. Click **Microsoft Graph > Delegated Permissions** and add the following scopes: 
@@ -94,7 +92,7 @@ You must configure an authentication connection on your Azure Bot Registration i
     * Contacts.Read
     * People.Read
     * User.ReadBasic.All
-
+    * User.Read
 9. In the Authentication tab, click **Add a platform**
     1. Select **Web**
     2. Set the URL to https://token.botframework.com/.auth/web/redirect
@@ -119,13 +117,13 @@ You must configure an authentication connection on your Azure Bot Registration i
 
 3. Add the required Microsoft Graph scopes to your Microsoft App:
     ```
-    az rest --method patch --url https://graph.microsoft.com/v1.0/applications/<objectId> --body "{ 'requiredResourceAccess': [{'resourceAppId': '00000003-0000-0000-c000-000000000000', 'resourceAccess': [ { 'type': 'Scope', 'id': 'ba47897c-39ec-4d83-8086-ee8256fa737d' }, { 'type': 'Scope', 'id': 'ff74d97f-43af-4b68-9f2a-b77ee6968c5d' },  { 'type': 'Scope', 'id': '1ec239c2-d7c9-4623-a91a-a9775856bb36' }, { 'type': 'Scope', 'id': 'b340eb25-3456-403f-be2f-af7a0d370277' } ]} ]}"
+    az rest --method patch --url https://graph.microsoft.com/v1.0/applications/<objectId> --body "{ 'requiredResourceAccess': [{'resourceAppId': '00000003-0000-0000-c000-000000000000', 'resourceAccess': [ { 'type': 'Scope', 'id': 'ba47897c-39ec-4d83-8086-ee8256fa737d' }, { 'type': 'Scope', 'id': 'ff74d97f-43af-4b68-9f2a-b77ee6968c5d' },  { 'type': 'Scope', 'id': '1ec239c2-d7c9-4623-a91a-a9775856bb36' }, { 'type': 'Scope', 'id': 'b340eb25-3456-403f-be2f-af7a0d370277' }, { 'type': 'Scope', 'id': 'e1fe6dd8-ba31-4d61-89e7-88639da4683d' } ]} ]}"
     ```
 
 
 4. Add your OAuth setting to your Azure Bot Service:
     ```
-    az bot authsetting create  --name <bot-name> --resource-group <bot-rg> --client-id <bot-app-id> --client-secret <bot-app-secret>  --service "Aadv2" --setting-name "Outlook" --provider-scope-string "Calendars.ReadWrite Contacts.Read People.Read User.ReadBasic.All" --parameters clientId="<bot-app-id>" clientSecret="<bot-app-secret>" tenantId=common
+    az bot authsetting create  --name <bot-name> --resource-group <bot-rg> --client-id <bot-app-id> --client-secret <bot-app-secret>  --service "Aadv2" --setting-name "Outlook" --provider-scope-string "Calendars.ReadWrite Contacts.Read People.Read User.Read User.ReadBasic.All" --parameters clientId="<bot-app-id>" clientSecret="<bot-app-secret>" tenantId=common
     ```
 
 5. Update your Bot settings with your OAuth Connection name in the **Advanced Settings View**:
@@ -141,7 +139,7 @@ For each of your bots, follow these steps to register allowed callers:
 2. Add the App ID(s) that should be allowed to call your bot. For your root bot, this should be the IDs of the skills. For the skill bots, this should be the ID of the root bots.
 
 ### 5. Run and test your bot locally
-1. Running your bot in Composer will automatically create add the following configuration in your root bot's settings, visibile in the **Advanced Settings View**, enabling to your communicate with your local skills:
+1. Running your bot in Composer will automatically create add the following configuration in your root bot's settings, visible in the **Advanced Settings View**, enabling to your communicate with your local skills:
 ```
 "skill": {
     "Calendar": {
