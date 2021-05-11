@@ -31,4 +31,32 @@ In this part, we will do the following:
 4. In the same window, give the bot a name (e.g., EnterprisePeopleBot) 
 5. Click “Next”
 6. In the next window, select “Create new resource”.
+7. Click “Next”
+8. In the “Configure resources” window below, enter the corresponding information.
+
+### In the “Azure details” subsection
+Azure Directory – select the Azure Active Directory tenant organization that owns the resources that we will provision.
+Subscription – select the Azure subscription within the AAD tenant organization that owns the resources that we will provision.
+Resource Group – select “Create new”, then enter a name for your new Azure Resource Group where the resources will be logically grouped under.
+
+### In the “Resource details” subsection
+Name – enter a name for the resources that will be created for each Azure resource type.
+Region – select the Azure region (e.g., West US) that the resources will be provisioned to.
+LUIS Region – select the Azure region (e.g., West US) that the LUIS resources will be provisioned to. 
+
+9. Click “Next”
+10. In the “Add resources” section, the three required resources (Microsoft Application Registration, Azure Hosting, Microsoft bot Channels Registration) is already selected.
+
+However, uncheck the following:
+* Azure Cosmos DB
+* Application Insights
+* Azure Blob Storage
+* Microsoft Language Understanding Prediction Account
+* Microsoft QnA Maker
+
+11. Click “Next”
+12. Confirm your list of resources in the “Review & create” window
+13. Click “Create”
+14. At this stage, the Bot Composer will provision these resources above to Azure. You can see the progress in the pop-up on the top right corner.
+15. If completed successfully, you will see the message "Provision Success".
 
