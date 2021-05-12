@@ -1,15 +1,3 @@
----
-title: Enterprise People Bot Template Tutorial - Bot Composer
-description: 
-keywords: 
-author: lauren-mills
-ms.author: 
-manager: 
-ms.topic: 
-ms.service: bot-composer
-ms.date: 
----
-
 # Tutorial: Setup your Enterprise People Bot
 
 ## Create your project in Composer
