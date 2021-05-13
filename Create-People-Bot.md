@@ -8,8 +8,8 @@ The Enterprise Calendar Bot template is included in the Bot Framework Composer b
 1. Enter your desired Name, Location, and Runtime type then select **Create**
 
 ## Provision Azure resources
-The Enterprise People Bot requires Azure resources in order to run locally. Follow thse steps to provisioned the required resources:
-1. Create a publishing profile and provision resources according to the steps in [Provision in Composer](). The following resources are required for local development:
+The Enterprise People Bot requires Azure resources in order to run locally. Follow these steps to provisioned the required resources:
+1. Create a publishing profile and provision resources according to the steps in [Publish a bot to Azure](https://docs.microsoft.com/composer/how-to-publish-bot). The following resources are required for local development:
     * Microsoft Application Registration
     * Azure Hosting
     * Microsoft Bot Channels Registration
@@ -63,7 +63,7 @@ You must configure an authentication connection on your Azure Bot in order to lo
     }
     ```
 
-### Option 2: Using [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli)
+### Option 2: Using [Azure CLI](https://docs.microsoft.com/cli/azure/install-azure-cli)
 1. Get your Microsoft App Object ID (used in later steps):
     ```
     az ad app show --id <bot-app-id> --query objectId
@@ -91,10 +91,10 @@ You must configure an authentication connection on your Azure Bot in order to lo
     }
     ```
 
-# Next steps
+## Next steps
 After you have completed the preceding steps to run and test locally, you can follow these steps to publish your bot to Azure:
 
-## Publish to Azure
+### Publish to Azure
 To publish your Enterprise People Bot, follow these steps:
 1. Create a publishing profile and provision resources according to the steps in [Provision in Composer](). The following resources are required for production environments:
     * Microsoft Application Registration
@@ -104,6 +104,5 @@ To publish your Enterprise People Bot, follow these steps:
     * Application Insights
     * Microsoft Language Understanding Authoring Account
     * Microsoft Language Understanding Prediction Account
-    * Microsoft QnA Maker
 
 1. Publish your bot via the **Publish** tab
