@@ -36,8 +36,8 @@ The Enterprise Assistant Bot requires Azure resources in order to run locally. F
 
 ## Provision skills and configure authentication
 Complete the setup guides for each of your skills:
-* **[Enterprise Calendar Bot](enterprise-calendar-overview.md)**
-* **[Enterprise People Bot](enterprise-people-overview.md)**
+* **[Enterprise Calendar Bot](https://github.com/microsoft/botframework-components/wiki/Create-Calendar-Bot)**
+* **[Enterprise People Bot](https://github.com/microsoft/botframework-components/wiki/Create-People-Bot)**
 
 ## Configure allowed callers
 For each of your bots, follow these steps to register allowed callers:
