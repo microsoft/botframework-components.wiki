@@ -1,10 +1,10 @@
 ---
 title: Enterprise Assistant Bot Template Tutorial - Bot Composer
-description: 
+description: Tutorial for creating and using Enterprise Assistant Bot Template in Bot Composer
 keywords: 
 author: lauren-mills
-ms.author: 
-manager: 
+ms.author: kamrani
+manager: kamrani
 ms.topic: 
 ms.service: bot-composer
 ms.date: 
@@ -20,8 +20,8 @@ The Enterprise Assistant Bot template is included in the Bot Framework Composer 
 1. Enter your desired Name, Location, and Runtime type then select **Create**
 
 ## Provision Azure resources
-The Enterprise Assistant Bot requires Azure resources in order to run locally. Follow thse steps to provisioned the required resources:
-1. Create a publishing profile and provision resources according to the steps in [Provision in Composer](). The following resources are required for local development:
+The Enterprise Assistant Bot requires Azure resources in order to run locally. Follow these steps to provisioned the required resources:
+1. Create a publishing profile and provision resources according to the steps in [Publish a bot to Azure](https://docs.microsoft.com/composer/how-to-publish-bot). The following resources are required for local development:
     * Microsoft Application Registration
     * Azure Hosting
     * Microsoft Bot Channels Registration
@@ -36,8 +36,8 @@ The Enterprise Assistant Bot requires Azure resources in order to run locally. F
 
 ## Provision skills and configure authentication
 Complete the setup guides for each of your skills:
-* **[Enterprise Calendar Bot]()**
-* **[Enterprise People Bot]()**
+* **[Enterprise Calendar Bot](enterprise-calendar-overview.md)**
+* **[Enterprise People Bot](enterprise-people-overview.md)**
 
 ## Configure allowed callers
 For each of your bots, follow these steps to register allowed callers:
@@ -60,16 +60,16 @@ For each of your bots, follow these steps to register allowed callers:
       }
     ```
 
-# Next steps
+## Next steps
 After you have completed the preceding steps to run and test locally, you can follow these steps to publish your projects to Azure:
 
-## Create skill manifests & publish skills
+### Create skill manifests & publish skills
 Once your resources are provisioned and your authentication settings have been configured, follow these steps to create a skill manifest and publish each of your skills:
 1. In the **Create** tab, click the **More Options** button beside your skill project.
 
 1. Select **Export as skill** to launch the manifest creation flow
 
-1. Fill in the properties, dialogs, and triggers you would like to include. Learn more about skill manifest contents [here]().
+1. Fill in the properties, dialogs, and triggers you would like to include. Learn more about [skill manifests](https://docs.microsoft.com/azure/bot-service/skills-write-manifest-2-1).
 
 1. Fill in the allowed callers field with the ID of your root bot
 
@@ -77,9 +77,9 @@ Once your resources are provisioned and your authentication settings have been c
 
 1. Finally, click **Generate and Publish** to publish your skill to your endpoint with the generated manifest. 
 
-## Publish to Azure
+### Publish to Azure
 To publish your Enterprise Assistant Bot, follow these steps:
-1. Create a publishing profile and provision resources according to the steps in [Provision in Composer](). The following resources are required for production environments:
+1. Create a publishing profile and provision resources according to the steps in [Publish a bot to Azure](https://docs.microsoft.com/composer/how-to-publish-bot). The following resources are required for production environments:
     * Microsoft Application Registration
     * Azure Hosting
     * Microsoft Bot Channels Registration
