@@ -1,15 +1,3 @@
----
-title: Enterprise Calendar Bot Template Tutorial - Bot Composer
-description: Tutorial for creating and using Enterprise Calendar Bot Template in Bot Composer
-keywords: 
-author: lauren-mills
-ms.author: kamrani
-manager: kamrani
-ms.topic: 
-ms.service: bot-composer
-ms.date: 
----
-
 # Tutorial: Setup your Enterprise Calendar Bot
 
 ## Create your project in Composer
